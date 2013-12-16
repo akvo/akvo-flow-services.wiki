@@ -1,2 +1,2 @@
-* [akvo-reports]
-* [akvo-ingest]
+* [[akvo-reports]]
+* [[akvo-ingest]]
