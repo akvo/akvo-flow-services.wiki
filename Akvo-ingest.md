@@ -6,9 +6,14 @@
 5. fires summarizers in queue
 
 ####Pipeline
-#####Ingest data from queue
-1. Subscribe to ingest queue, to which several publishers publish incoming data. For example: a service listening to the device messages that there is data waiting, a web form, changes made on the website. Each message in this queue has a type, which defines what type it is: "device-zip", "web-form", "dashboard-edit", etc. Each
+#####Data publishers
+1. Publish normalised data to incoming data queue. For example: a service listening to the device messages that there is data waiting on S3, a web form, changes made on the website. Each message in this queue has a type, which defines what type it is: "device-zip", "web-form", "dashboard-edit", etc. Each message that is published contains data about a single survey Instance. Depending on the type described above, different keys will be present, such as uuid, surveyedLocaleId, etc.
 
-2. ads fdsa 
+#####Data ingestion
+2. Ingest data from incoming data queue. Depending on the need for geocoding, refer data to the geocoding queue, or to the persistence queue directly. 
 
 #####Geocode
+
+##### Persistence
+
+##### Summarizers
