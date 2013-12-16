@@ -7,6 +7,6 @@
 
 ####Pipeline
 1. Ingest data from queue:
-* Subscribe to ingest queue, to which several publishers publish incoming data. For example: a service listening to the device messages that there is data waiting, a web form, changes made on the website. Each message in this queue has a type, which defines what type it is: "device-zip", "web-form", "dashboard-edit", etc. 
+    Subscribe to ingest queue, to which several publishers publish incoming data. For example: a service listening to the device messages that there is data waiting, a web form, changes made on the website. Each message in this queue has a type, which defines what type it is: "device-zip", "web-form", "dashboard-edit", etc. 
 
 2. 
