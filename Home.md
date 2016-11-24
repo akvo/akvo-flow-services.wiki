@@ -1,4 +1,4 @@
-Welcome to the Akvo Flow Services Wiki page. The Akvo Flow Services are complimented by the core services, which are described here: https://github.com/akvo/akvo-core-services/wiki. The system consists of * [[akvo-ingest]]
+Welcome to the Akvo Flow Services Wiki page. The Akvo Flow Services are complimented by the core services, which are described here: https://github.com/akvo/akvo-core-services/wiki. The system consists of [[akvo-ingest]]
 
 # About Akvo Flow
 A data collection and monitoring tool that works anywhere. Using a smarthphone and an online workspace, Akvo Flow makes it simple to gather reliable geographically referenced data that can be used straight away.
